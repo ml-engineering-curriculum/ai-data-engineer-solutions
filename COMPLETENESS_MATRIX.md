@@ -2,14 +2,14 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/ai-data-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/ai-data-engineer-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
-**Overall: 79%**
+**Overall: 96%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `██████░░░░` 57% | 35/61 exercises solved |
+| Solutions | `█████████░` 92% | 56/61 exercises solved |
 
 ## Modules
 
@@ -21,12 +21,12 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | `mod-104-data-quality-measurement-and-audit` | ✅ Complete | 34,905 | 8 | 5 | — | 5/5 |
 | `mod-105-deduplication-at-scale` | ✅ Complete | 34,714 | 8 | 5 | — | 5/5 |
 | `mod-106-benchmark-contamination-and-decontamination` | ✅ Complete | 41,131 | 8 | 5 | — | 5/5 |
-| `mod-107-labeling-operations-and-annotation-programs` | ✅ Complete | 38,691 | 9 | 6 | — | 0/6 |
-| `mod-108-synthetic-data-generation-at-production-scale` | ✅ Complete | 25,914 | 10 | 6 | — | 6/6 |
-| `mod-109-dataset-versioning-lineage-reproducibility` | ✅ Complete | 24,633 | 9 | 5 | — | 0/5 |
-| `mod-110-pii-and-privacy-risk-for-training-data` | ✅ Complete | 25,928 | 9 | 5 | — | 0/5 |
-| `mod-111-data-quality-monitoring-and-regression` | ✅ Complete | 21,593 | 9 | 5 | — | 0/5 |
-| `mod-112-cross-functional-data-program-and-communication` | ✅ Complete | 26,978 | 10 | 5 | — | 0/5 |
+| `mod-107-labeling-operations-and-annotation-programs` | ✅ Complete | 38,691 | 9 | 6 | — | 6/6 |
+| `mod-108-synthetic-data-generation-at-production-scale` | ✅ Complete | 42,076 | 10 | 6 | — | 6/6 |
+| `mod-109-dataset-versioning-lineage-reproducibility` | ✅ Complete | 36,802 | 9 | 5 | — | 0/5 |
+| `mod-110-pii-and-privacy-risk-for-training-data` | ✅ Complete | 38,668 | 9 | 5 | — | 5/5 |
+| `mod-111-data-quality-monitoring-and-regression` | ✅ Complete | 35,582 | 9 | 5 | — | 5/5 |
+| `mod-112-cross-functional-data-program-and-communication` | ✅ Complete | 38,740 | 10 | 5 | — | 5/5 |
 
 ## How this is calculated
 
