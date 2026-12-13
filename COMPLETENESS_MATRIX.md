@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/ai-data-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/ai-data-engineer-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -25,7 +25,7 @@ _Generated 2026-12-06 by `aicg org completeness`._
 | `mod-108-synthetic-data-generation-at-production-scale` | ✅ Complete | 42,076 | 10 | 6 | — | 6/6 |
 | `mod-109-dataset-versioning-lineage-reproducibility` | ✅ Complete | 36,802 | 9 | 5 | — | 5/5 |
 | `mod-110-pii-and-privacy-risk-for-training-data` | ✅ Complete | 38,668 | 9 | 5 | — | 5/5 |
-| `mod-111-data-quality-monitoring-and-regression` | ✅ Complete | 35,582 | 9 | 5 | — | 5/5 |
+| `mod-111-data-quality-monitoring-and-regression` | ✅ Complete | 35,789 | 9 | 5 | — | 5/5 |
 | `mod-112-cross-functional-data-program-and-communication` | ✅ Complete | 38,740 | 10 | 5 | — | 5/5 |
 
 ## How this is calculated
